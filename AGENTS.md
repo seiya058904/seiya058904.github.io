@@ -20,4 +20,4 @@
 
 ## Security & Authorization
 - Public comments never select `user_email`; comment writes go through the Worker service role only. `js/comments-config.js` holds public config only; server secrets stay in Worker env/secrets.
-- Never read, print, or commit `.env`, `.dev.vars`, or secrets. Explicit authorization is required before commits, pushes, deploys, releases, tags, DB/SQL writes, auth/permission/prod/billing changes, dependency installs, auto-fixes, or whole-repo formatting.
+- Never read, print, or commit `.env`, `.dev.vars`, or secrets. Explicit authorization is required before local commits, tags, DB/SQL writes, auth/permission/prod/billing changes, dependency installs, auto-fixes, or whole-repo formatting.
