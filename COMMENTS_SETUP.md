@@ -84,7 +84,7 @@ These URLs allow login, signup, password reset, and email verification to return
 In the Worker folder, run:
 
 ```bash
-cd "D:\xia zai\AI project\5.13\my-personal-website\ppt-likes-api"
+cd "<repo-root>/ppt-likes-api"
 npx wrangler secret put SUPABASE_URL
 npx wrangler secret put SUPABASE_ANON_KEY
 npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY
@@ -107,14 +107,14 @@ Do not write the real service role key into this repository.
 Start the Worker:
 
 ```bash
-cd "D:\xia zai\AI project\5.13\my-personal-website\ppt-likes-api"
+cd "<repo-root>/ppt-likes-api"
 npm run dev
 ```
 
 Start the static frontend:
 
 ```bash
-cd "D:\xia zai\AI project\5.13\my-personal-website"
+cd "<repo-root>"
 npx serve . -l 4173
 ```
 
@@ -141,7 +141,7 @@ Check:
 After SQL and local tests are ready:
 
 ```bash
-cd "D:\xia zai\AI project\5.13\my-personal-website\ppt-likes-api"
+cd "<repo-root>/ppt-likes-api"
 npm run deploy
 ```
 
@@ -150,7 +150,7 @@ npm run deploy
 After you confirm the local tests:
 
 ```bash
-cd "D:\xia zai\AI project\5.13\my-personal-website"
+cd "<repo-root>"
 git add account.html index.html mobile.html js/auth.js js/profile.js js/account.js js/comments.js css/auth.css css/account.css css/comments.css COMMENTS_SETUP.md supabase/profiles_init.sql ppt-likes-api/src
 git commit -m "Add profile display names"
 git push
